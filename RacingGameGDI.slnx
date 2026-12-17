@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RacingGameGDI/RacingGameGDI.vcxproj" Id="39e9ae67-e38f-408c-84c5-e72414a7d60c" />
+</Solution>
