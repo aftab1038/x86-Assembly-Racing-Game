@@ -40,7 +40,7 @@ The graphical version does not require the Irvine32 library.
 
 ## Sound effects
 
-The game calls the Win32 multimedia function `PlaySoundA` through a dedicated assembly procedure (`PlayEffect`). Sounds are played asynchronously so gameplay is not blocked during playback.
+The game call the Win32 multimedia function `PlaySoundA` through a dedicated assembly procedure (`PlayEffect`). Sounds are played asynchronously so gameplay is not blocked during playback.
 
 | Audio file | Event |
 | --- | --- |
